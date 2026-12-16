@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 
-// Класс студента (2-й уровень иерархии: Person -> Student)
+// Клас студента (2-й рівень ієрархії: Person -> Student)
 public class Student extends Person implements Calculatable {
 
     private ArrayList<Integer> grades = new ArrayList<>();
@@ -14,7 +14,7 @@ public class Student extends Person implements Calculatable {
         grades.add(grade);
     }
 
-    // При добавлении работы её оценка тоже попадает в список оценок
+    // Під час додавання роботи її оцінка теж потрапляє до списку оцінок
     public void addWork(StudyWork work) {
         works.add(work);
         grades.add(work.getGrade());
@@ -28,7 +28,7 @@ public class Student extends Person implements Calculatable {
         return works;
     }
 
-    // Математическая задача №1: сумма элементов массива
+    // Математична задача №1: сума елементів масиву
     @Override
     public int calculateSum(int[] numbers) {
         int sum = 0;
@@ -38,7 +38,7 @@ public class Student extends Person implements Calculatable {
         return sum;
     }
 
-    // Средний балл считается через сумму элементов массива оценок
+    // Середній бал рахується через суму елементів масиву оцінок
     @Override
     public double calculateAverage() {
         if (grades.isEmpty()) {
@@ -53,13 +53,13 @@ public class Student extends Person implements Calculatable {
 
     @Override
     public void printInfo() {
-        System.out.println("Студент: " + getFullName() + ", возраст: " + age);
-        System.out.println("  Оценки: " + grades);
-        System.out.printf("  Средний балл: %.2f%n", calculateAverage());
+        System.out.println("Студент: " + getFullName() + ", вік: " + age);
+        System.out.println("  Оцінки: " + grades);
+        System.out.printf("  Середній бал: %.2f%n", calculateAverage());
         if (works.isEmpty()) {
-            System.out.println("  Учебных работ нет");
+            System.out.println("  Навчальних робіт немає");
         } else {
-            System.out.println("  Учебные работы:");
+            System.out.println("  Навчальні роботи:");
             for (StudyWork work : works) {
                 work.printInfo();
             }

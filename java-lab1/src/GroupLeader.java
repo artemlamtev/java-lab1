@@ -1,4 +1,4 @@
-// Класс старосты (3-й уровень иерархии: Person -> Student -> GroupLeader)
+// Клас старости (3-й рівень ієрархії: Person -> Student -> GroupLeader)
 public class GroupLeader extends Student {
 
     private String duties;
@@ -14,7 +14,7 @@ public class GroupLeader extends Student {
 
     @Override
     public void printInfo() {
-        System.out.println("[Староста группы] Обязанности: " + duties);
+        System.out.println("[Староста групи] Обов'язки: " + duties);
         super.printInfo();
     }
 }

@@ -1,28 +1,28 @@
-// Главный класс программы
+// Головний клас програми
 public class Main {
 
     public static void main(String[] args) {
-        System.out.println("=== Лабораторная работа. Вариант 7 ===");
+        System.out.println("=== Лабораторна робота №1. Варіант 7 ===");
         System.out.println();
 
-        // Создание преподавателя и группы
-        Teacher teacher = new Teacher("Ирина", "Коваленко", 45, "Программирование");
-        Group group = new Group("ПИ-21", teacher);
+        // Створення викладача та групи
+        Teacher teacher = new Teacher("Ірина", "Коваленко", 45, "Програмування");
+        Group group = new Group("ПІ-21", teacher);
 
-        // Создание студентов и старосты
-        GroupLeader leader = new GroupLeader("Андрей", "Шевченко", 19, "ведёт журнал посещаемости");
-        Student student1 = new Student("Мария", "Бондаренко", 18);
+        // Створення студентів і старости
+        GroupLeader leader = new GroupLeader("Андрій", "Шевченко", 19, "веде журнал відвідування");
+        Student student1 = new Student("Марія", "Бондаренко", 18);
         Student student2 = new Student("Олег", "Мельник", 20);
         Student student3 = new Student("Анна", "Ткаченко", 19);
 
-        // Добавление студентов в группу
+        // Додавання студентів до групи
         group.addStudent(leader);
         group.addStudent(student1);
         group.addStudent(student2);
         group.addStudent(student3);
         System.out.println();
 
-        // Добавление оценок
+        // Додавання оцінок
         leader.addGrade(4);
         leader.addGrade(5);
         student1.addGrade(5);
@@ -31,42 +31,42 @@ public class Main {
         student2.addGrade(4);
         student3.addGrade(4);
 
-        // Добавление учебных работ
-        leader.addWork(new StudyWork("Лабораторная работа №1", "Программирование", 5));
-        student1.addWork(new StudyWork("Лабораторная работа №1", "Программирование", 5));
-        student1.addWork(new StudyWork("Курсовая работа", "Базы данных", 4));
-        student2.addWork(new StudyWork("Реферат", "Философия", 4));
+        // Додавання навчальних робіт
+        leader.addWork(new StudyWork("Лабораторна робота №1", "Програмування", 5));
+        student1.addWork(new StudyWork("Лабораторна робота №1", "Програмування", 5));
+        student1.addWork(new StudyWork("Курсова робота", "Бази даних", 4));
+        student2.addWork(new StudyWork("Реферат", "Філософія", 4));
 
-        // Удаление студента
+        // Видалення студента
         group.removeStudent("Ткаченко");
-        group.removeStudent("Иванов");
+        group.removeStudent("Іванов");
         System.out.println();
 
-        // Вывод информации обо всех студентах
+        // Виведення інформації про всіх студентів
         group.printInfo();
         System.out.println();
 
-        // Средний балл каждого студента
+        // Середній бал кожного студента
         group.printAverageGrades();
         System.out.println();
 
-        // Лучший студент
+        // Найкращий студент
         Student best = group.findBestStudent();
         if (best != null) {
-            System.out.printf("Лучший студент: %s, средний балл: %.2f%n",
+            System.out.printf("Найкращий студент: %s, середній бал: %.2f%n",
                     best.getFullName(), best.calculateAverage());
         }
         System.out.println();
 
-        // Математическая задача №1: сумма элементов массива целых чисел
-        System.out.println("=== Математическая задача №1 ===");
+        // Математична задача №1: сума елементів масиву цілих чисел
+        System.out.println("=== Математична задача №1 ===");
         int[] numbers = {5, 12, -3, 8, 20, 7};
-        System.out.print("Массив: ");
+        System.out.print("Масив: ");
         for (int number : numbers) {
             System.out.print(number + " ");
         }
         System.out.println();
         int sum = student1.calculateSum(numbers);
-        System.out.println("Сумма элементов массива: " + sum);
+        System.out.println("Сума елементів масиву: " + sum);
     }
 }

@@ -1,4 +1,4 @@
-// Класс учебной работы (лабораторная, курсовая и т.д.)
+// Клас навчальної роботи (лабораторна, курсова тощо)
 public class StudyWork implements Printable {
 
     private String title;
@@ -25,6 +25,6 @@ public class StudyWork implements Printable {
 
     @Override
     public void printInfo() {
-        System.out.println("    Работа: \"" + title + "\" (" + subject + "), оценка: " + grade);
+        System.out.println("    Робота: \"" + title + "\" (" + subject + "), оцінка: " + grade);
     }
 }

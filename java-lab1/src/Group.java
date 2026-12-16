@@ -1,6 +1,6 @@
 import java.util.ArrayList;
 
-// Класс учебной группы
+// Клас навчальної групи
 public class Group implements Printable {
 
     private String name;
@@ -22,19 +22,19 @@ public class Group implements Printable {
 
     public void addStudent(Student student) {
         students.add(student);
-        System.out.println("Добавлен студент: " + student.getFullName());
+        System.out.println("Додано студента: " + student.getFullName());
     }
 
-    // Удаление студента по фамилии
+    // Видалення студента за прізвищем
     public void removeStudent(String lastName) {
         for (int i = 0; i < students.size(); i++) {
             if (students.get(i).getLastName().equals(lastName)) {
-                System.out.println("Удалён студент: " + students.get(i).getFullName());
+                System.out.println("Видалено студента: " + students.get(i).getFullName());
                 students.remove(i);
                 return;
             }
         }
-        System.out.println("Студент с фамилией " + lastName + " не найден");
+        System.out.println("Студента з прізвищем " + lastName + " не знайдено");
     }
 
     public Student findStudent(String lastName) {
@@ -46,7 +46,7 @@ public class Group implements Printable {
         return null;
     }
 
-    // Поиск студента с самым высоким средним баллом
+    // Пошук студента з найвищим середнім балом
     public Student findBestStudent() {
         if (students.isEmpty()) {
             return null;
@@ -61,7 +61,7 @@ public class Group implements Printable {
     }
 
     public void printAverageGrades() {
-        System.out.println("Средний балл каждого студента:");
+        System.out.println("Середній бал кожного студента:");
         for (Student student : students) {
             System.out.printf("  %s: %.2f%n", student.getFullName(), student.calculateAverage());
         }
@@ -69,9 +69,9 @@ public class Group implements Printable {
 
     @Override
     public void printInfo() {
-        System.out.println("Группа: " + name);
+        System.out.println("Група: " + name);
         curator.printInfo();
-        System.out.println("Количество студентов: " + students.size());
+        System.out.println("Кількість студентів: " + students.size());
         System.out.println("--------------------------------------------");
         for (Student student : students) {
             student.printInfo();

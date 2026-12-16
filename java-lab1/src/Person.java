@@ -1,4 +1,4 @@
-// Базовый класс человека (1-й уровень иерархии)
+// Базовий клас людини (1-й рівень ієрархії)
 public class Person implements Printable {
 
     protected String firstName;
@@ -29,6 +29,6 @@ public class Person implements Printable {
 
     @Override
     public void printInfo() {
-        System.out.println("Человек: " + getFullName() + ", возраст: " + age);
+        System.out.println("Людина: " + getFullName() + ", вік: " + age);
     }
 }

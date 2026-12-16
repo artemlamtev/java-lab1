@@ -1,4 +1,4 @@
-// Класс преподавателя (наследник Person)
+// Клас викладача (нащадок Person)
 public class Teacher extends Person {
 
     private String subject;
@@ -14,6 +14,6 @@ public class Teacher extends Person {
 
     @Override
     public void printInfo() {
-        System.out.println("Преподаватель: " + getFullName() + ", возраст: " + age + ", предмет: " + subject);
+        System.out.println("Викладач: " + getFullName() + ", вік: " + age + ", предмет: " + subject);
     }
 }
